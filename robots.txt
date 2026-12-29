@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lifehousechurchkoramangala.github.io/sitemap.xml
